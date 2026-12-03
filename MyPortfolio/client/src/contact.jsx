@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { create } from '../contact/api-contact.js';
 import contact4 from '../src/assets/contact4.jfif';

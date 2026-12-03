@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import {
     Paper,
     List,
@@ -42,7 +42,7 @@ export default function Users() {
                 All Users
             </Typography>
             <List dense>
-                {users.map((item, i) => (
+                {users.map((item) => (
                     <Link
                         component={RouterLink}
                         to={`/user/${item._id}`}

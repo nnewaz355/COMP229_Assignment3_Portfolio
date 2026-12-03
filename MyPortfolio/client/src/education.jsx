@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { create } from '../qualification/api-qualification.js';
 import academic from '../src/assets/academic.jfif';
