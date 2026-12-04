@@ -4,12 +4,15 @@ import cookieParser from "cookie-parser";
 import compress from "compression";
 import cors from "cors";
 import helmet from "helmet";
+import path from "path";
 import authRoutes from './routes/auth.routes.js'
 import contactRoutes from './routes/contact.routes.js'
 import projectRoutes from './routes/project.routes.js'
 import qualificationRoutes from './routes/qualification.routes.js'
 import userRoutes from './routes/user.routes.js';
+const CURRENT_WORKING_DIR = process.cwd();
 const app = express();
+app.use(express.static(path.join(CURRENT_WORKING_DIR, "dist/app")));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use('/', authRoutes)
